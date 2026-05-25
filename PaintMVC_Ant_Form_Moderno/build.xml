@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="PaintMVC_Ant_Form_Moderno" default="run" basedir=".">
+    <description>Proyecto Ant para Paint MVC Swing CRUD SVG.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
